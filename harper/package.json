@@ -5,9 +5,9 @@
   "type": "module",
   "license": "Apache-2.0",
   "scripts": {
-    "start": "harperdb run .",
-    "dev": "harperdb dev .",
-    "deploy": "npx -y dotenv-cli -- harperdb deploy . restart=rolling replicated=true"
+    "start": "harper run .",
+    "dev": "harper dev .",
+    "deploy": "npx -y dotenv-cli -- harper deploy . restart=rolling replicated=true"
   },
   "prettier": "@harperdb/code-guidelines/prettier",
   "devDependencies": {
