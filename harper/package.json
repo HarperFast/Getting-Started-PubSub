@@ -14,5 +14,8 @@
     "@harperdb/code-guidelines": "^0.0.6",
     "eslint": "^9.39.1",
     "prettier": "^3.6.2"
+  },
+  "dependencies": {
+    "harper": "5.0.11"
   }
 }
