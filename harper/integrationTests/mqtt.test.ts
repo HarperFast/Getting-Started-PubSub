@@ -2,7 +2,7 @@
  * Verifies the MQTT pub/sub messaging path — the core of this starter.
  *
  * The `Sensors` table is exported, so Harper maps the MQTT topic `Sensors/{id}`
- * to that record: publishing to `Sensors/101` upserts the record, and a
+ * to that record: publishing to `Sensors/102` upserts the record, and a
  * subscriber to the same topic receives the published payload. This test
  * connects two MQTT clients (one subscriber, one publisher) to the running
  * Harper instance and asserts the message is delivered end to end.
@@ -41,7 +41,7 @@ suite('MQTT pub/sub', (ctx: ContextWithHarper) => {
 		await teardownHarper(ctx);
 	});
 
-	test('subscriber receives a message published to Sensors/101', async () => {
+	test('subscriber receives a message published to Sensors/102', async () => {
 		const brokerUrl = `mqtt://${ctx.harper.hostname}:${MQTT_PORT}`;
 		const topic = 'Sensors/102';
 		const payload = { id: '102', temp: 68.25, location: 'cold-storage' };
