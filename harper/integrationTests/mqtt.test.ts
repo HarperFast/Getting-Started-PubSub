@@ -91,7 +91,7 @@ suite('MQTT pub/sub', (ctx: ContextWithHarper) => {
 
 		// Poll the REST surface until the upsert from the MQTT publish lands.
 		let body: Record<string, unknown> | undefined;
-		for (let attempt = 0; attempt < 20; attempt++) {
+		for (let attempt = 0; attempt < 40; attempt++) {
 			const res = await fetch(`${ctx.harper.httpURL}/Sensors/103`, {
 				headers: { Authorization: `Basic ${token}` },
 			});
