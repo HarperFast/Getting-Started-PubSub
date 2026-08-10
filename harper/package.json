@@ -20,6 +20,6 @@
     "typescript": "5.9.3"
   },
   "dependencies": {
-    "harper": "5.0.28"
+    "harper": "^5.2.1"
   }
 }
