@@ -7,7 +7,7 @@ A Harper application demonstrating MQTT messaging capabilities.
 Make sure you have [installed Harper](https://docs.harperdb.io/docs/deployments/install-harper):
 
 ```sh
-npm install -g harperdb
+npm install -g harper
 ```
 
 Then install project dependencies:
@@ -65,7 +65,7 @@ npm run deploy
 
 ## Documentation
 
-- [HarperDB Documentation](https://docs.harperdb.io/docs)
+- [Harper Documentation](https://docs.harperdb.io/docs)
 - [Components Reference](https://docs.harperdb.io/docs/reference/components)
 - [Getting Started Guide](https://docs.harperdb.io/docs)
 

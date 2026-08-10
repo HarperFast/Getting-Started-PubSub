@@ -5,14 +5,21 @@
   "type": "module",
   "license": "Apache-2.0",
   "scripts": {
-    "start": "harperdb run .",
-    "dev": "harperdb dev .",
-    "deploy": "npx -y dotenv-cli -- harperdb deploy . restart=rolling replicated=true"
+    "start": "harper run .",
+    "dev": "harper dev .",
+    "deploy": "npx -y dotenv-cli -- harper deploy . restart=rolling replicated=true",
+    "test:integration": "harper-integration-test-run integrationTests/**/*.test.ts"
   },
   "prettier": "@harperdb/code-guidelines/prettier",
   "devDependencies": {
     "@harperdb/code-guidelines": "^0.0.6",
+    "@harperfast/integration-testing": "0.4.0",
     "eslint": "^9.39.1",
-    "prettier": "^3.6.2"
+    "mqtt": "5.15.1",
+    "prettier": "^3.6.2",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "harper": "5.2.1"
   }
 }
